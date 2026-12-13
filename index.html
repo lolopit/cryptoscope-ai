@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoScope AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">CRYPTO<span>SCOPE</span> AI</div>
+        <div class="status">● SYSTEM ONLINE</div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <p class="subtitle">AI TRADING INTELLIGENCE</p>
+            <h1>CryptoScope <span>AI</span></h1>
+            <p>Интеллектуальная аналитика криптовалютного рынка</p>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <p>BTC / USDT</p>
+                <h2 id="btc-price">Загрузка...</h2>
+                <span>Bitcoin</span>
+            </div>
+            <div class="card">
+                <p>ETH / USDT</p>
+                <h2 id="eth-price">Загрузка...</h2>
+                <span>Ethereum</span>
+            </div>
+            <div class="card">
+                <p>TRADING MODE</p>
+                <h2>MANUAL</h2>
+                <span>Ручная торговля</span>
+            </div>
+        </section>
+
+<section class="chart-section">
+<div class="chart-header">
+    <h2 id="chart-title">BTC / USDT MARKET CHART</h2>
+
+    <select id="symbol-select">
+        <option value="BTCUSDT">BTC / USDT</option>
+        <option value="ETHUSDT">ETH / USDT</option>
+    </select>
+
+    <span>LIVE MARKET</span>
+</div>
+
+
+
+
+<div class="timeframes">
+    <button class="timeframe active" data-interval="1">1m</button>
+    <button class="timeframe" data-interval="5">5m</button>
+    <button class="timeframe" data-interval="15">15m</button>
+    <button class="timeframe" data-interval="60">1h</button>
+    <button class="timeframe" data-interval="240">4h</button>
+</div>
+
+<div class="chart-container">
+<div id="trading-chart"></div>
+
+<div class="rsi-header">
+    <h3>RSI (14)</h3>
+    <span id="rsi-value">Загрузка...</span>
+</div>
+
+<div id="rsi-chart"></div>
+</div>
+</section>
+
+<section class="signal-section">
+    <div class="signal-header">
+        <h2>AI TRADING SIGNAL</h2>
+        <span>LIVE ANALYSIS</span>
+    </div>
+
+    <div class="signal-card">
+        <div class="signal-status" id="signal-status">
+            WAIT
+        </div>
+<div class="signal-strength">
+    <span>СИЛА СИГНАЛА</span>
+    <strong id="signal-strength-value">—</strong>
+</div>
+        <div class="signal-details">
+            <div>
+                <span>EMA TREND</span>
+                <strong id="ema-signal">WAIT</strong>
+            </div>
+
+            <div>
+                <span>RSI SIGNAL</span>
+                <strong id="rsi-signal">WAIT</strong>
+            </div>
+        </div>
+    </div>
+
+            <h2>AI Market Analysis</h2>
+            <p id="analysis">Ожидание рыночных данных...</p>
+            <button id="analyze-btn">ANALYZE MARKET</button>
+        </section>
+    </main>
+
+    <footer>CRYPTOSCOPE AI · DEVELOPMENT BUILD 1.0</footer>
+<script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
